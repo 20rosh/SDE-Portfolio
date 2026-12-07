@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Roshani Singh, a software developer based in Nagpur, India, showcasing full-stack web applications.">
+  <title>Roshani Singh — Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Day/night switch: a hidden checkbox + CSS :has() flips the theme, so no JavaScript or event listeners are needed -->
+  <input type="checkbox" id="theme" class="sr" aria-label="Switch between day and night mode">
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <a href="#home" class="logo" aria-label="Roshani Singh, back to home"><span>RS</span></a>
+    <label for="theme" class="toggle" title="Day / night">
+      <i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i>
+    </label>
+    <nav aria-label="Main">
+      <a href="#home">Home</a><a href="about.html">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HOME ===== -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hello"><span></span> Software developer · Nagpur, India</p>
+        <h1>Roshani Singh</h1>
+        <p class="hero-role">Software Developer</p>
+        <p class="role">
+          Full-stack developer skilled in MongoDB, Express, React and Node.js, with basic knowledge of AWS services for hosting and storage. <br>
+          I build full-stack web applications and thoughtful user experiences that solve practical problems.</p>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/roshanisingh2005/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/20rosh" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+        <a class="btn" href="#projects">Explore my work <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-accent"></div>
+        <img class="profile float" src="images/profile.svg" alt="Portrait monogram for Roshani Singh">
+        <div class="experience-chip"><strong>CS Graduate</strong><span>Web · Full-stack</span></div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects">
+      <p class="section-kicker">Selected work</p>
+      <h2>Projects that solve real problems</h2>
+      <div class="cards project-grid">
+        <article class="card proj">
+          <i class="fa-solid fa-cloud-sun"></i><h3>SkyCast Weather App</h3>
+          <p>Responsive weather app with city and location search, current conditions, a five-day forecast, and saved search history.</p>
+          <div class="project-tags"><span>JavaScript</span><span>Open-Meteo API</span><span>Geolocation</span></div>
+          <div class="project-links"><a href="https://github.com/20rosh/Roshani_SkyCast-Weather-App" target="_blank" rel="noopener">View code <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="https://20rosh.github.io/Roshani_SkyCast-Weather-App/" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+        </article>
+        <article class="card proj">
+          <i class="fa-solid fa-book-open"></i><h3>RoseBookStore</h3>
+          <p>Responsive book management app to browse, search, and view book details, with a form for adding books.</p>
+          <div class="project-tags"><span>React</span><span>Vite</span><span>React Router</span></div>
+          <div class="project-links"><a href="https://github.com/20rosh/RoseBookStore-App" target="_blank" rel="noopener">View code <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a href="https://20rosh.github.io/RoseBookStore-App/" target="_blank" rel="noopener">Live demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+        </article>
+        <article class="card proj">
+          <i class="fa-solid fa-burger"></i><h3>Food Delivery App</h3>
+          <p>Full-stack food ordering project with separate customer, admin, and server applications.</p>
+          <div class="project-tags"><span>React</span><span>Express</span><span>MongoDB</span><span>Stripe</span></div>
+          <div class="project-links"><a href="https://github.com/20rosh/food-dellll" target="_blank" rel="noopener">View code <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+      <p class="section-kicker">Tools I use</p>
+      <h2>Skills &amp; technologies</h2>
+      <div class="skill-groups">
+        <div class="skill-group"><h3>Frontend</h3><p>JavaScript · React · HTML · CSS · Tailwind Css </p></div>
+        <div class="skill-group"><h3>Backend</h3><p>Node.js · Express · MongoDB · REST APIs</p></div>
+        <div class="skill-group"><h3>Tools</h3><p>Git · GitHub · Vite · NodeJs</p></div>
+      </div>
+    </section>
+
+    <section id="certificates">
+      <p class="section-kicker">Learning &amp; growth</p>
+      <h2>Certificates</h2>
+      <div class="certificate-grid">
+        <article class="card certificate-card">
+          <i class="fa-solid fa-award" aria-hidden="true"></i>
+          <div><h3>Unstop Talent Park</h3><a class="certificate-link" href="certificates/Unstop%20Talent%20Park.pdf" target="_blank" rel="noopener">View certificate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="card certificate-card">
+          <i class="fa-solid fa-award" aria-hidden="true"></i>
+          <div><h3>AWS Internship — Training</h3><a class="certificate-link" href="certificates/Roshani%20Singh%20-%20AWS%20Internship%20-%20Training.pdf" target="_blank" rel="noopener">View certificate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="card certificate-card">
+          <i class="fa-solid fa-award" aria-hidden="true"></i>
+          <div><h3>AWS Internship — Internship</h3><a class="certificate-link" href="certificates/Roshani%20Singh%20-%20AWS%20Internship%20-%20Internship.pdf" target="_blank" rel="noopener">View certificate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="card certificate-card">
+          <i class="fa-solid fa-award" aria-hidden="true"></i>
+          <div><h3>DSA Course — DevTown</h3><a class="certificate-link" href="certificates/DSA%20Course%20DEVTOWN.pdf" target="_blank" rel="noopener">View certificate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+        <article class="card certificate-card">
+          <i class="fa-solid fa-award" aria-hidden="true"></i>
+          <div><h3>Core Concepts of C++ — DevTown</h3><a class="certificate-link" href="certificates/Core%20Concepts%20of%20C%2B%2B%20Course%20DEVTOWN.pdf" target="_blank" rel="noopener">View certificate <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+      <div class="contact-panel">
+        <p class="section-kicker">Let’s connect</p>
+        <h2>Have a project or opportunity in mind?</h2>
+        <p>I'm open to connecting with teams and people working on meaningful software.</p>
+        <a class="btn" href="mailto:roshanisingh2005@gmail.com">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <a class="btn" href="mailto:roshanisingh2005@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+    <a class="btn" href="https://www.linkedin.com/in/roshanisingh2005/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+    <a class="btn" href="https://github.com/20rosh" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+    <p>© 2026 Roshani Singh · Nagpur, India</p>
+  </footer>
+  <script>
+    const sectionLinks = [...document.querySelectorAll('.site-header nav a[href^="#"]')];
+    const sections = sectionLinks
+      .map(link => document.querySelector(link.getAttribute('href')))
+      .filter(Boolean);
+
+    const setActiveSection = id => {
+      sectionLinks.forEach(link => {
+        if (link.getAttribute('href') === `#${id}`) {
+          link.setAttribute('aria-current', 'location');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    };
+
+    const sectionObserver = new IntersectionObserver(entries => {
+      const visibleSections = entries
+        .filter(entry => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+      if (visibleSections.length) setActiveSection(visibleSections[0].target.id);
+    }, { rootMargin: '-20% 0px -60% 0px', threshold: [0, 0.25, 0.5, 0.75, 1] });
+
+    sections.forEach(section => sectionObserver.observe(section));
+  </script>
+</body>
+</html>
