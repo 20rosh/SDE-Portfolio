@@ -4,7 +4,8 @@ A responsive, static portfolio for showcasing software development projects, ski
 
 ## Live Demo
 
-The portfolio is ready for static hosting. Add the deployed site URL here once it has been published.
+The portfolio is ready (static hosting).
+https://20rosh.github.io/SDE-Portfolio/
 
 ## Preview
 
@@ -14,7 +15,7 @@ Open `index.html` in a browser, or serve the `portfolio` folder with any static 
 
 - `index.html` — Home, projects, skills, certificates, and contact sections.
 - `about.html` — About and education details.
-- The header navigation highlights the section currently in view on the home page and the current page on the About page.
+- The header navigation highlights the section currently in view on the home    page and the current page on the About page.
 - The theme switch toggles between dark and light themes.
 - Layout and styling are in `css/style.css`.
 
